@@ -1,0 +1,252 @@
+{
+  "personalInfo": {
+    "name": "Akshay Patel",
+    "title": "Frontend Developer",
+    "location": "Indore, MP, India",
+    "phone": "+91-8435492115",
+    "email": "akshayaksh23484@gmail.com",
+    "linkedin": "https://linkedin.com/in/akshaypatel-18",
+    "github": "https://github.com/AkshayPatel7000",
+    "profileImage": "https://lh3.googleusercontent.com/a/ACg8ocL0es3U86GLBhzm18_eQb1BLo_BhNr4u0NKge4eNsqkvHsWjf53SA=s288-c-no",
+    "summary": "I'm passionate about technology with 4+ years of experience as a Front End Developer, driven and excited to build new experiences for the end-user, apply best practices, and learn and implement current technology."
+  },
+  "skills": {
+    "technical": [
+      { "name": "React Native", "level": 95, "category": "Frontend" },
+      { "name": "React JS", "level": 90, "category": "Frontend" },
+      { "name": "JavaScript", "level": 88, "category": "Language" },
+      { "name": "Next.js", "level": 85, "category": "Frontend" },
+      { "name": "HTML/CSS", "level": 80, "category": "Frontend" },
+      { "name": "Flutter", "level": 65, "category": "Mobile" },
+      { "name": "Node JS", "level": 80, "category": "Backend" },
+      { "name": "Express JS", "level": 75, "category": "Backend" },
+      { "name": "MongoDB", "level": 60, "category": "Database" }
+    ],
+    "tools": [
+      "Android Studio",
+      "Xcode",
+      "Git",
+      "Figma",
+      "Firebase",
+      "Jira",
+      "Redux DevTools"
+    ]
+  },
+  "experience": [
+    {
+      "title": "Frontend Developer",
+      "company": "RSVP Technologies PVT LTD",
+      "location": "Noida, UP (Remote)",
+      "duration": "Apr 2024 - Current",
+      "type": "Full-time",
+      "responsibilities": [
+        "Developed and maintained React Native applications",
+        "Implemented cross-platform mobile solutions",
+        "Collaborated with design teams for optimal UX"
+      ]
+    },
+    {
+      "title": "React Native Developer",
+      "company": "TaskCraft Technologies",
+      "location": "Indore, MP",
+      "duration": "Jan 2024 - Mar 2024",
+      "type": "Contract",
+      "responsibilities": [
+        "Built mobile applications using React Native",
+        "Integrated third-party APIs and services",
+        "Optimized app performance"
+      ]
+    },
+    {
+      "title": "React Native Developer",
+      "company": "MoreYeahs Inc.",
+      "location": "Indore, MP",
+      "duration": "Sept 2021 - Dec 2023",
+      "type": "Full-time",
+      "responsibilities": [
+        "Developed cross-platform mobile applications",
+        "Implemented Redux for state management",
+        "Worked on performance optimization"
+      ]
+    },
+    {
+      "title": "React Native Developer",
+      "company": "Gyrix TechnoLabs LLP",
+      "location": "Indore, MP",
+      "duration": "Dec 2020 - Sept 2021",
+      "type": "Full-time",
+      "responsibilities": [
+        "Developed cross-platform mobile applications",
+        "Implemented Redux for state management",
+        "Worked on performance optimization"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "title": "Loan Recovery Management System",
+      "description": "Designed, developed, and deployed a loan-recovery management platform.",
+      "technologies": ["React Native", "React JS"],
+      "features": [
+        "Real-time loan tracking",
+        "Payment management",
+        "Automated notifications",
+        "Dashboard analytics"
+      ],
+      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop",
+      "category": "Web Application"
+    },
+    {
+      "title": "E-commerce Art Platform",
+      "description": "Designed and developed a platform to sell and buy artworks.",
+      "technologies": ["React Native", "React JS", "Next.js"],
+      "features": [
+        "Cross-platform e-commerce functionalities",
+        "Art marketplace",
+        "Secure payments",
+        "Artist profiles"
+      ],
+      "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Society Management System",
+      "description": "Designed and developed a simple application for academic students to prepare for their school and entrance exams.",
+      "technologies": ["React Native"],
+      "features": [
+        "Exam preparation",
+        "Student management",
+        "Academic tracking",
+        "Progress monitoring"
+      ],
+      "image": "https://images.unsplash.com/photo-1504384308090-c894fdcc538d?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "E-office",
+      "description": "Designed and developed a platform for Indore Nagar Nigam officials to manage and assign tasks to employees.",
+      "technologies": ["React Native"],
+      "features": [
+        "Task assignment and management",
+        "Employee tracking",
+        "Administrative dashboard",
+        "Workflow automation"
+      ],
+      "image": "https://images.unsplash.com/photo-1521791136064-7986c2920216?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Learning Management System",
+      "description": "Designed and developed an educational app to aid students in school and entrance-exam preparations.",
+      "technologies": ["React Native", "Redux"],
+      "features": [
+        "Course management",
+        "Assessment tools",
+        "Progress tracking",
+        "Interactive learning"
+      ],
+      "image": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Fleet Management System",
+      "description": "Designed and developed a vehicle and driver-tracking application, enabling admins to allot trips and monitor vehicle locations via the admin panel.",
+      "technologies": [
+        "React Native",
+        "Redux",
+        "ReactJS",
+        "MobX",
+        "Google Maps API"
+      ],
+      "features": [
+        "Vehicle & driver tracking",
+        "Trip assignment",
+        "Location monitoring",
+        "Route optimization"
+      ],
+      "image": "https://images.unsplash.com/photo-1449824913935-59a10b8d2000?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Airport Navigation System",
+      "description": "Developed a system to find the nearest airport list and provide navigation within airport terminals with the easiest routes.",
+      "technologies": ["React Native", "Maps API", "Location Services"],
+      "features": [
+        "Nearest-airport lookup",
+        "In-terminal navigation",
+        "Route planning",
+        "Location services"
+      ],
+      "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Players Recreation League",
+      "description": "Built a platform for individuals and groups to participate in active physical competitions supporting charitable organisations.",
+      "technologies": ["React Native", "Firebase", "Payment Integration"],
+      "features": [
+        "Competition management",
+        "Charity support",
+        "Team registration",
+        "Event scheduling"
+      ],
+      "image": "https://images.unsplash.com/photo-1521412644187-c49fa049e84d?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "E-commerce Store",
+      "description": "An international e-commerce grocery application developed for both admins and users.",
+      "technologies": ["React Native", "Payment Gateway", "API Integration"],
+      "features": [
+        "International grocery marketplace",
+        "Multi-currency support",
+        "Inventory management",
+        "Order tracking"
+      ],
+      "image": "https://images.unsplash.com/photo-1506744038136-46273834b3fb?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    },
+    {
+      "title": "Event Management App",
+      "description": "Developed an online platform to easily create, manage, and track events from scheduling to guest-list management.",
+      "technologies": ["React Native", "MobX", "ReactJS", "Firebase"],
+      "features": [
+        "Event creation",
+        "Scheduling",
+        "Guest-list tracking",
+        "RSVP management"
+      ],
+      "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?w=600&h=400&fit=crop",
+      "category": "Mobile Application"
+    }
+  ],
+  "education": [
+    {
+      "degree": "Bachelor of Technology in Computer Science",
+      "institution": "Acropolis Technical Campus, RGPV University",
+      "location": "Indore, MP",
+      "duration": "Aug 2017 - Mar 2021",
+      "achievements": [
+        "Photography Head of Entrepreneurship Cell",
+        "Active in technical fests and event management"
+      ]
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "LinkedIn",
+      "url": "https://linkedin.com/in/akshaypatel-18",
+      "icon": "linkedin"
+    },
+    {
+      "platform": "GitHub",
+      "url": "https://github.com/AkshayPatel7000",
+      "icon": "github"
+    },
+    {
+      "platform": "Email",
+      "url": "mailto:akshayaksh23484@gmail.com",
+      "icon": "mail"
+    }
+  ]
+}
