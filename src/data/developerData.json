@@ -12,15 +12,46 @@
   },
   "skills": {
     "technical": [
-      { "name": "React Native", "level": 95, "category": "Frontend" },
-      { "name": "React JS", "level": 90, "category": "Frontend" },
-      { "name": "JavaScript", "level": 88, "category": "Language" },
-      { "name": "Next.js", "level": 85, "category": "Frontend" },
-      { "name": "HTML/CSS", "level": 80, "category": "Frontend" },
-      { "name": "Flutter", "level": 65, "category": "Mobile" },
-      { "name": "Node JS", "level": 80, "category": "Backend" },
-      { "name": "Express JS", "level": 75, "category": "Backend" },
-      { "name": "MongoDB", "level": 60, "category": "Database" }
+      {
+        "name": "React Native",
+        "level": 95,
+        "category": "Frontend"
+      },
+      {
+        "name": "React JS",
+        "level": 90,
+        "category": "Frontend"
+      },
+      {
+        "name": "JavaScript",
+        "level": 88,
+        "category": "Language"
+      },
+      {
+        "name": "Next.js",
+        "level": 85,
+        "category": "Frontend"
+      },
+      {
+        "name": "HTML/CSS",
+        "level": 80,
+        "category": "Frontend"
+      },
+      {
+        "name": "Node JS",
+        "level": 80,
+        "category": "Backend"
+      },
+      {
+        "name": "Express JS",
+        "level": 75,
+        "category": "Backend"
+      },
+      {
+        "name": "MongoDB",
+        "level": 60,
+        "category": "Database"
+      }
     ],
     "tools": [
       "Android Studio",
@@ -84,22 +115,65 @@
   ],
   "projects": [
     {
-      "title": "Loan Recovery Management System",
-      "description": "Designed, developed, and deployed a loan-recovery management platform.",
-      "technologies": ["React Native", "React JS"],
-      "features": [
-        "Real-time loan tracking",
-        "Payment management",
-        "Automated notifications",
-        "Dashboard analytics"
+      "title": "Knip UI – VS Code Extension",
+      "description": "Built and published a React-powered VS Code extension that provides a visual interface for Knip’s static analysis, enabling safe and efficient JavaScript/TypeScript codebase cleanup directly inside the editor.",
+      "technologies": [
+        "TypeScript",
+        "React",
+        "VS Code Extension API",
+        "Node.js",
+        "Knip",
+        "Webview API"
       ],
-      "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop",
-      "category": "Web Application"
+      "features": [
+        "Detects unused files, exports, and types",
+        "Identifies unused and missing dependencies",
+        "Highlights unresolved modules and duplicate dependencies",
+        "One-click actions: open, comment out, delete, ignore, install/uninstall",
+        "Native VS Code sidebar integration",
+        "Collapsible sections with search functionality",
+        "Instant rescan from view title bar",
+        "In-panel Knip installation guidance",
+        "Supports npm, yarn, and pnpm",
+        "Optimized for JS/TS monorepos (Next.js, React)"
+      ],
+      "image": "https://media.licdn.com/dms/image/v2/D4D22AQEzfM6q0ASe_A/feedshare-shrink_800/B4DZjQixaoG8Ag-/0/1755845439968?e=1772668800&v=beta&t=mhCHgOUGUOlxwmEp_tUZTqxRTYFUTPaNwlq8-Y4q3b4",
+      "category": "VS Code Extension",
+      "live": "https://marketplace.visualstudio.com/items?itemName=akshay7000.knip-ui-extension",
+      "version": "0.2.0",
+      "publisher": "akshay7000"
+    },
+    {
+      "title": "Pinglyfy – Service Monitoring Platform",
+      "description": "Designed, developed, and deployed a real-time infrastructure and service monitoring platform to ensure uptime, reliability, and zero false-positive alerts.",
+      "technologies": [
+        "Next.js",
+        "React JS",
+        "Node.js",
+        "MongoDB",
+        "Vercel"
+      ],
+      "features": [
+        "Real-time uptime monitoring",
+        "Anti-false positive verification system",
+        "Instant alerts via Email & Webhooks",
+        "Public status pages",
+        "Response time analytics dashboard",
+        "Multi-location monitoring",
+        "Incident management & logs",
+        "Custom heartbeat monitoring"
+      ],
+      "image": "https://media.licdn.com/dms/image/v2/D4D22AQHW0QNj3ShKZw/feedshare-shrink_1280/B4DZxMxXfKHMAc-/0/1770814535982?e=1772668800&v=beta&t=GWu18GYFDCmRECi6RJHWFImEvjhBu4PxgkoMW6AcDhQ",
+      "category": "SaaS Web Application"
     },
     {
       "title": "E-commerce Art Platform",
       "description": "Designed and developed a platform to sell and buy artworks.",
-      "technologies": ["React Native", "React JS", "Next.js"],
+      "technologies": [
+        "React Native",
+        "React JS",
+        "Next.js"
+      ],
       "features": [
         "Cross-platform e-commerce functionalities",
         "Art marketplace",
@@ -112,7 +186,9 @@
     {
       "title": "Society Management System",
       "description": "Designed and developed a simple application for academic students to prepare for their school and entrance exams.",
-      "technologies": ["React Native"],
+      "technologies": [
+        "React Native"
+      ],
       "features": [
         "Exam preparation",
         "Student management",
@@ -125,7 +201,9 @@
     {
       "title": "E-office",
       "description": "Designed and developed a platform for Indore Nagar Nigam officials to manage and assign tasks to employees.",
-      "technologies": ["React Native"],
+      "technologies": [
+        "React Native"
+      ],
       "features": [
         "Task assignment and management",
         "Employee tracking",
@@ -138,7 +216,10 @@
     {
       "title": "Learning Management System",
       "description": "Designed and developed an educational app to aid students in school and entrance-exam preparations.",
-      "technologies": ["React Native", "Redux"],
+      "technologies": [
+        "React Native",
+        "Redux"
+      ],
       "features": [
         "Course management",
         "Assessment tools",
@@ -170,7 +251,11 @@
     {
       "title": "Airport Navigation System",
       "description": "Developed a system to find the nearest airport list and provide navigation within airport terminals with the easiest routes.",
-      "technologies": ["React Native", "Maps API", "Location Services"],
+      "technologies": [
+        "React Native",
+        "Maps API",
+        "Location Services"
+      ],
       "features": [
         "Nearest-airport lookup",
         "In-terminal navigation",
@@ -183,7 +268,11 @@
     {
       "title": "Players Recreation League",
       "description": "Built a platform for individuals and groups to participate in active physical competitions supporting charitable organisations.",
-      "technologies": ["React Native", "Firebase", "Payment Integration"],
+      "technologies": [
+        "React Native",
+        "Firebase",
+        "Payment Integration"
+      ],
       "features": [
         "Competition management",
         "Charity support",
@@ -196,7 +285,11 @@
     {
       "title": "E-commerce Store",
       "description": "An international e-commerce grocery application developed for both admins and users.",
-      "technologies": ["React Native", "Payment Gateway", "API Integration"],
+      "technologies": [
+        "React Native",
+        "Payment Gateway",
+        "API Integration"
+      ],
       "features": [
         "International grocery marketplace",
         "Multi-currency support",
@@ -209,7 +302,12 @@
     {
       "title": "Event Management App",
       "description": "Developed an online platform to easily create, manage, and track events from scheduling to guest-list management.",
-      "technologies": ["React Native", "MobX", "ReactJS", "Firebase"],
+      "technologies": [
+        "React Native",
+        "MobX",
+        "ReactJS",
+        "Firebase"
+      ],
       "features": [
         "Event creation",
         "Scheduling",
